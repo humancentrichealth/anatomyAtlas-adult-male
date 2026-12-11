@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path("extremities.py")
+s=p.read_text().replace('.015+.98*(z-.00046)','.015+1.215*(z-.00046)').replace('a.ROOT/"native-e"/which','a.ROOT/"native-j"/which')
+p.write_text(s)
+p=Path("lower_articulations.py")
+s=p.read_text().replace('ref=[(.077,.010),(.094,.004),(.135,-.006)','ref=[(.077,.028),(.094,.022),(.135,-.006)').replace('"native-f"/"hip-knee"','"native-j"/"hip-knee"')
+p.write_text(s)
+p=Path("derives.py")
+s=p.read_text().replace('return [.74*x,.94497+.74*y,.067+.74*z]','return [.74*x,.94497+.74*y,.074+.74*z]').replace('else "native-h" if role=="bladder"','else "native-j" if role=="bladder"')
+p.write_text(s)

@@ -1,0 +1,9 @@
+{
+  "job": "ADULT-MALE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Canonical mesh and coarse signed somatic compartment chart with full-body SKL2. Follow the registered scene member for exact constituent anatomy. Two-tier native instance assembly with content-addressed native leaves, proper motors and positive uniform scale. The normal cutaways preserve the whole-frame context; named high-detail target picks use the registered local carriers.",
+  "openScope": "Synthetic anatomical reference. Some registered regional donors use comparative anatomy and do not supply individual correspondence. Finite modeled apposition and measured gaps do not establish physio\u00adlogical flow or dynamic contact pressure. Clinical release remains held.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave80\\adult-male-integrated-body-r2"
+}

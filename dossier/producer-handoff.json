@@ -1,0 +1,843 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "ADULT-MALE",
+  "jobIds": [
+    "ADULT-MALE"
+  ],
+  "assetId": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2",
+  "wave": 80,
+  "producer": "w80-p2-adult-male-integrated-body",
+  "status": "engineering-candidate",
+  "scope": "Canonical mesh and coarse signed somatic compartment chart with full-body SKL2. Follow the registered scene member for exact constituent anatomy. Two-tier native instance assembly with content-addressed native leaves, proper motors and positive uniform scale. The normal cutaways preserve the whole-frame context; named high-detail target picks use the registered local carriers.",
+  "openScope": [
+    "Synthetic anatomical reference. Some registered regional donors use comparative anatomy and do not supply individual correspondence. Finite modeled apposition and measured gaps do not establish physio\u00adlogical flow or dynamic contact pressure. Clinical release remains held."
+  ],
+  "packageRoot": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2",
+  "technicalStatus": "pass",
+  "modelValidationStatus": "pass",
+  "reopenMatch": true,
+  "primarySha256": "470d9ef7663beae42972d66c54f890c46e2ef674e711b17ab4462be609bcaddc",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#male-thoracic-pleuropericardial-visceral-cavity": {
+      "member": "outputs/sections/axial-right-dependent-pleural-recess.json",
+      "sourceSha256": "86ecb72537706a5bd9c28a897842cb1427ecebba8a5536d383e809d4931c9f1c",
+      "offTargetComponents": 0,
+      "genuineLumenTriangles": 1098,
+      "excludedBoundaryTriangles": 4,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "scope": "Registered actual costodiaphragmatic recess of the indicated lung only. Separate left and right physical pleural sacs and separate mediastinal cardiac compartment.",
+      "mode": "enclosed",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+          "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+          "bytes": 11275
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-scene.json",
+          "sha256": "5870c189465321b39a8b427154c7e75f71e7c7500261bdcf469bc92290997fc0",
+          "bytes": 62181
+        }
+      ],
+      "counterparts": [
+        {
+          "member": "outputs/sections/axial-left-dependent-pleural-recess.json",
+          "sourceSha256": "d6708b08d2e1abb555b1876b07d6e8231eb843f72b563842abf48efab51e1f52",
+          "offTargetComponents": 0,
+          "genuineLumenTriangles": 1070,
+          "excludedBoundaryTriangles": 4,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+            "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+            "bytes": 11275
+          },
+          "scope": "Registered actual costodiaphragmatic recess of the indicated lung only. Separate left and right physical pleural sacs and separate mediastinal cardiac compartment.",
+          "mode": "enclosed",
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+              "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+              "bytes": 11275
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-scene.json",
+              "sha256": "5870c189465321b39a8b427154c7e75f71e7c7500261bdcf469bc92290997fc0",
+              "bytes": 62181
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#male-craniospinal-meningeal-neural-cavity": {
+      "member": "outputs/sections/axial-registered-neural-theca-dissection.json",
+      "sourceSha256": "8229244fc8891308e03aaac10b880645e6e68565b78a0b66ab2422e51352eaaa",
+      "offTargetComponents": 0,
+      "genuineLumenTriangles": 2112,
+      "excludedBoundaryTriangles": 6108,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "scope": "Only native cap centroids within the removed pial cord boundary count. Already-patent subarachnoid fluid and field-border triangles are outside the occupied score. Dural and arachnoid apertures stay in the same world chart.",
+      "mode": "occupied-interface",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+          "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+          "bytes": 11275
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-scene.json",
+          "sha256": "5870c189465321b39a8b427154c7e75f71e7c7500261bdcf469bc92290997fc0",
+          "bytes": 62181
+        }
+      ],
+      "intactPrimarySha256": "470d9ef7663beae42972d66c54f890c46e2ef674e711b17ab4462be609bcaddc",
+      "intactTissueSection": "outputs/sections/axial-registered-intact-neural-theca.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#axial-registered-intact-neural-theca-tissue",
+      "intactTissueSourceSha256": "992daac8a6dfffbdf76e6f42ee8926d36cc894cccd7e3ada782715c74a08ddb8",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "qualifiedIntactTissueTriangles": 2304,
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "radialDepth": [
+        0.08,
+        0.87
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#male-abdominopelvic-peritoneal-android-cavity": {
+      "member": "outputs/sections/axial-offset-superior-8mm-android-peritoneal-dissection.json",
+      "sourceSha256": "ded100907a63b549f71b89a673146ff14b85dc0bc9e3c79973b8ec927e77977f",
+      "offTargetComponents": 0,
+      "genuineLumenTriangles": 503,
+      "excludedBoundaryTriangles": 8831,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "scope": "Scores only proven native removed-envelope cap centroids that coincide with registered intestinal wall at the selected plane. Bladder and prostate are separate extraperitoneal anatomy. No free space across bowel lumen or outside the android rim was credited.",
+      "mode": "occupied-interface",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+          "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+          "bytes": 11275
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-scene.json",
+          "sha256": "5870c189465321b39a8b427154c7e75f71e7c7500261bdcf469bc92290997fc0",
+          "bytes": 62181
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/supervisor/independent-native-field-scope.json",
+          "sha256": "12f365c1762a908f1d36c7e8329a7cdc1788306cc6ce74608212f4fe21dbffa5",
+          "bytes": 15077
+        }
+      ],
+      "intactPrimarySha256": "470d9ef7663beae42972d66c54f890c46e2ef674e711b17ab4462be609bcaddc",
+      "intactTissueSection": "outputs/sections/axial-registered-intact-intestinal-pelvic-wall.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:digestive:adult-reference:adult-complete-duodenum-jejunum-ileum-ileocecal-appendix-ascending-transverse-descending-sigmoid-colon-and-anorectum-skl2:r3#intestinal-tissue-wall",
+      "intactTissueSourceSha256": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "qualifiedIntactTissueTriangles": 1988,
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+        "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+        "bytes": 11275
+      },
+      "radialDepth": [
+        0.08,
+        0.87
+      ]
+    }
+  },
+  "planeReviews": {
+    "midsagittal-male-whole-body-visceral-axis": {
+      "member": "outputs/controls/midsagittal-male-whole-body-visceral-axis.json",
+      "reason": "Exact cardinal whole male somatic landmark plane. Named score paths use the separately registered actual regional sources."
+    },
+    "coronal-male-thoracoabdominopelvic-compartments": {
+      "member": "outputs/controls/coronal-male-thoracoabdominopelvic-compartments.json",
+      "reason": "Exact cardinal whole male somatic landmark plane. Named score paths use the separately registered actual regional sources."
+    },
+    "axial-male-thoracic-and-android-pelvic": {
+      "member": "outputs/controls/axial-male-thoracic-and-android-pelvic.json",
+      "reason": "Exact cardinal whole male somatic landmark plane. Named score paths use the separately registered actual regional sources."
+    },
+    "axial-male-thoracic-companion-level": {
+      "member": "outputs/controls/axial-male-thoracic-companion-level.json",
+      "reason": "Exact cardinal whole male somatic landmark plane. Named score paths use the separately registered actual regional sources."
+    }
+  },
+  "registeredNativeScene": {
+    "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/registered-visceral-scene.10d",
+    "sha256": "e3f896fde45bc212cc482191cc15a2704dc37ab200bcef6d64a89db3d6d3179f",
+    "bytes": 51424
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/selection.json",
+      "sha256": "ae23c49ccf7894bfedd215605c641d4f2df1ac7dfd7aa199af4016fb42ed222c",
+      "bytes": 7379
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.hmc",
+      "sha256": "7d4cda3d70e67f59a421350cedf2deb86f1657c1af37eda017dce8dd1843f9d7",
+      "bytes": 113254196
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/strict/adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.hmc",
+      "sha256": "7d4cda3d70e67f59a421350cedf2deb86f1657c1af37eda017dce8dd1843f9d7",
+      "bytes": 113254196
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/repack.vibe",
+      "sha256": "fc7371f2f46fcf60eb382b54f8a7069e13027fee26c286d5198a3d65019151a6",
+      "bytes": 7395
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/preview/review-receipt.json",
+      "sha256": "f1ee96d806cfe00c61d99813c1e970cb9e5cc8ade8e499594929f16f504d4125",
+      "bytes": 4003
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-occupancy.json",
+      "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+      "bytes": 11275
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/registered-native-scene.json",
+      "sha256": "5870c189465321b39a8b427154c7e75f71e7c7500261bdcf469bc92290997fc0",
+      "bytes": 62181
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/topology-and-openings.json",
+      "sha256": "ddee0ee3821ab085b80ca33fc33039031a47d2f08649c611f4dcf1ae6db19a3a",
+      "bytes": 4131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/semantic-parity.json",
+      "sha256": "525e47295a9c2da39639157f67a7e5050c9dfcac9875c42640c931215ddd553b",
+      "bytes": 38355
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/hmc-member-sha256.json",
+      "sha256": "a849c354e965cfb6720252b1b0572a48aa84f8e41674dfc6a5f66d94e32a7166",
+      "bytes": 11646
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/canonical-scene-reopen.json",
+      "sha256": "47701f8939c2976836f581f3270bfb796ab98d08ef46a49b837e2f29285c9763",
+      "bytes": 19981
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/native-model-validation-receipt.json",
+      "sha256": "fda1d1a9ec8a12d278153087d544d5022bf69f33c533b549c76f7817ed6bb7ad",
+      "bytes": 5784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/verify-outputs.log",
+      "sha256": "9b649d92f663a9e130c09d2d36b49948e5e4f0567a18e9867cb1106688386bf1",
+      "bytes": 15033
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/strict-reopen.log",
+      "sha256": "0feffc4e67a3c8a41bea59a62ce647d110d60841cd1652599552994177cda45a",
+      "bytes": 748
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/model-parameter-ledger.json",
+      "sha256": "b39e30f6a73a899dbdac39e1d42cfc78c3ef5a77aca0c0ea9791566fa362060e",
+      "bytes": 9515
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/preview/front-view-assumed.png",
+      "sha256": "20116059bebaa4122284f6b0f0078f8572091ad2cd5dadd11ad2ffc001593ada",
+      "bytes": 371517
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/preview/side-view-assumed.png",
+      "sha256": "379b711f2733527f922d6643751f20d4ab81bb0da65c0a56c118a1e44b2b48e6",
+      "bytes": 252816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/preview/three-quarter-view-assumed.png",
+      "sha256": "91875d608571edf94159506df871234a17748fb2428957381f534e56f0a40509",
+      "bytes": 382839
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.10d",
+      "sha256": "470d9ef7663beae42972d66c54f890c46e2ef674e711b17ab4462be609bcaddc",
+      "bytes": 567744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.sdfb",
+      "sha256": "405091d164083bc36811d1d689330f26f256fd79bb94e1cd116754277f01d628",
+      "bytes": 344512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/controls/axial-male-thoracic-and-android-pelvic.json",
+      "sha256": "366e2055d63f27a10996ed8b78a731efcdfde648e7dcd29720c93ef34811d30e",
+      "bytes": 1403
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/controls/axial-male-thoracic-companion-level.json",
+      "sha256": "269113cce3446ece346e8d8f88cf171d6fcb3d91d56b4dfb9481f1efe31fdd14",
+      "bytes": 1404
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/controls/coronal-male-thoracoabdominopelvic-compartments.json",
+      "sha256": "96a47516ca441f463510667f4d23a3063c82d5b057d315f7043116bcefc629cc",
+      "bytes": 1400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/controls/midsagittal-male-whole-body-visceral-axis.json",
+      "sha256": "36f81cb4754d67af6ccabfb6080316e3c8a531e8aae1320d57076e2385fecbaa",
+      "bytes": 1401
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/whole.vibe",
+      "sha256": "6827cc51944bdca8664e7bdf86a1afe6b6e7003b6e6c6771f6d97b189c16e1e9",
+      "bytes": 224826
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-left-dependent-pleural-recess.10d",
+      "sha256": "d6708b08d2e1abb555b1876b07d6e8231eb843f72b563842abf48efab51e1f52",
+      "bytes": 192896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-left-dependent-pleural-recess.sdfb",
+      "sha256": "189f19cb8a7f7d5849345d34741c628ad04771b793555a36db7a2d01f8e6aa18",
+      "bytes": 139456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/sections/axial-left-dependent-pleural-recess.json",
+      "sha256": "9db4512e808432f6cd38f3269298daacfe9f01980af329f0fd8f3b3b329b0c6d",
+      "bytes": 1429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/left.vibe",
+      "sha256": "4fc67a65ba0830317079954264a0c8bcec41f069ba2fe4cfd4bd7ffd1f982954",
+      "bytes": 35123
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-right-dependent-pleural-recess.10d",
+      "sha256": "86ecb72537706a5bd9c28a897842cb1427ecebba8a5536d383e809d4931c9f1c",
+      "bytes": 195264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-right-dependent-pleural-recess.sdfb",
+      "sha256": "c597162041612ba83ea805a1dff34c0081c34f8a96f24390deba6d55d5e4b136",
+      "bytes": 141760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/sections/axial-right-dependent-pleural-recess.json",
+      "sha256": "e6d5ecfa806d1bddda659a1a5e87eb709f7bf7aacb97d3e813f5f0dfa3e99c44",
+      "bytes": 1431
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/right.vibe",
+      "sha256": "c4477d4c4496d68b530dadaf6d7f1acb0db395705b0e47513e4de16e99bc4ff7",
+      "bytes": 36045
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-registered-intact-neural-theca.10d",
+      "sha256": "992daac8a6dfffbdf76e6f42ee8926d36cc894cccd7e3ada782715c74a08ddb8",
+      "bytes": 284864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-registered-intact-neural-theca.sdfb",
+      "sha256": "1e6c90c1d58eccb88ebde795cdb24bdc845d9f2f153a67c99963b48be1cdc772",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/sections/axial-registered-intact-neural-theca.json",
+      "sha256": "ff193f65b07ee575c9b48f3edae19bc05302467cf5e21dac2da7905de68e07f2",
+      "bytes": 1439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/neural-intact.vibe",
+      "sha256": "83b1e331b644050a1b715dc8c3c1792a4f33a3f2628c251ae11075df3db431ee",
+      "bytes": 28565
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-registered-neural-theca-dissection.10d",
+      "sha256": "8229244fc8891308e03aaac10b880645e6e68565b78a0b66ab2422e51352eaaa",
+      "bytes": 244096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-registered-neural-theca-dissection.sdfb",
+      "sha256": "eb0a33cea5dd894eadc4da8745c8f09906cbb990a44b5dde500abecdc4413bcb",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/sections/axial-registered-neural-theca-dissection.json",
+      "sha256": "b453c3e492601d61e502b8cf6f0090c987adbb87ce63ed2e0d8c25dcaa8c33b3",
+      "bytes": 1450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/neural-dissection.vibe",
+      "sha256": "be9d3d09fc488d69d495865bc8a95008dc2a8fbfe1639259cd4663706f5b11d0",
+      "bytes": 28578
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-offset-superior-8mm-android-peritoneal-dissection.10d",
+      "sha256": "ded100907a63b549f71b89a673146ff14b85dc0bc9e3c79973b8ec927e77977f",
+      "bytes": 258880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/axial-offset-superior-8mm-android-peritoneal-dissection.sdfb",
+      "sha256": "12d67d3276b5f493c1843d4ad1e523f9774b9a99b0aafd0cdacc7309dcf87bb5",
+      "bytes": 237376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/sections/axial-offset-superior-8mm-android-peritoneal-dissection.json",
+      "sha256": "8fcaaba3055b0a242e0c60bfa59d2fda7c9489b55deb8b558254ab19aec194b4",
+      "bytes": 1472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/peritoneal.vibe",
+      "sha256": "e27f943e6a103e6baaf6c34c0c7395f3c4b8267594dfc6f8ed09897873e8043d",
+      "bytes": 15888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/sections/axial-registered-intact-intestinal-pelvic-wall.json",
+      "sha256": "a1aa71effdec138550f3da5f2f119e463738e1f6d30855be824e045523f650f8",
+      "bytes": 1373
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/intestinal-intact-section.vibe",
+      "sha256": "aed1ca59a86f71d266dc6f5e09b42e211fa7f02cd12cfb9001a7346d0a5cdd6c",
+      "bytes": 422
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/registered-visceral-scene.10d",
+      "sha256": "e3f896fde45bc212cc482191cc15a2704dc37ab200bcef6d64a89db3d6d3179f",
+      "bytes": 51424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/authoring/assembly.vibe",
+      "sha256": "48db178031245ba8d7d16e99e0863bf998c781ee30fbf3396e05bac34d0f2ed8",
+      "bytes": 20564
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/arterial-tree.10d",
+      "sha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "bytes": 728640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/bladder.10d",
+      "sha256": "5416ccd6d9f9ce0f30fc3708c201fdb6d9ffb5da8daf81a1fa27af2d25ba710f",
+      "bytes": 67840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/brain.10d",
+      "sha256": "20d3d71f9c6f9068c94834a8ea5f7102c8d0614561c60828c48bd26302d90fd2",
+      "bytes": 304064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/cervical-bones.10d",
+      "sha256": "33081b7b503cc85087515398b4db24b97ae82b0cfb439c434e9b34d1ee3aaa23",
+      "bytes": 950976
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/cervicothoracic-bridge.10d",
+      "sha256": "7c61b1273280e7782ee5c44d6df960ba64390c5c4f25c5640fd7afb39bf536aa",
+      "bytes": 534464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/costal-cage.10d",
+      "sha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+      "bytes": 762560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/foot-bones.10d",
+      "sha256": "53ad45c9a8fb0cf99e6e1c7dc059a6d5363c4da268481d59e095f31a1be7b879",
+      "bytes": 185792
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/forearm-arm.10d",
+      "sha256": "d460136c78d69f95897586c658192c3c9143ffdc52f1fe21db035723d6334409",
+      "bytes": 323712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/hand-bones.10d",
+      "sha256": "c90f45fef4142b3f66c79ce0efec68192d07acf9d9c6073ab8b97104159e6abd",
+      "bytes": 210752
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/heart.10d",
+      "sha256": "eb6289dd9e08215a10b8553f67935f3c3267d95aaef9cc923f43c60da70ffd89",
+      "bytes": 603840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/hip-knee-shanks.10d",
+      "sha256": "7dfe2dca70071a8bb2b059a9356a6717f790bf33b2fa3fd1c0c84dc4b19d58cc",
+      "bytes": 1586944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/intestines.10d",
+      "sha256": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a",
+      "bytes": 808448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/kidneys.10d",
+      "sha256": "68cd53d88f5c9430e3b324fe02b70eb5125bf84c6f3350bf90a6233f9035849e",
+      "bytes": 511680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/liver.10d",
+      "sha256": "eeb61bb98459bc42a08b32b0877fb6c3d25cf8387aa7e8c9b09d136d35dab028",
+      "bytes": 822592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/lower-muscular-context.10d",
+      "sha256": "33e812cecb5aac0f50d997dab3b8b02d330195547f418401b6f635a45b87f559",
+      "bytes": 1344896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/lumbar-bones.10d",
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6",
+      "bytes": 905664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/lungs.10d",
+      "sha256": "8cc338f59d169a9197394fbd7f70a28aad7097424cb818cd9cfd08cfa6ae8f4e",
+      "bytes": 2100480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/male-interpubic-disc.10d",
+      "sha256": "287dfc42bb568f237614bc09dcd0c1af1a83dfee83f16c69ddf369620f7e106f",
+      "bytes": 257728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/male-reproductive.10d",
+      "sha256": "06b079d8e2d96a31890eff4618d402fa1b879006f3c586bccc8ddc96c0e045d1",
+      "bytes": 1029632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/osseous-cranium.10d",
+      "sha256": "f823e9a71f5a1ae5c4d5dbd3b922e5f1bd15932472252cba37f10fca5007a60a",
+      "bytes": 538240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/pancreas.10d",
+      "sha256": "109aa58f9052a6bc6147802c69e0e6d390519e8e6862d30aae9dc2324055a44c",
+      "bytes": 495552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/shoulder-girdle.10d",
+      "sha256": "c6811382974faa48c439c552ee18693190bd22a370688ff9fa98d95380149934",
+      "bytes": 746560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/spinal.10d",
+      "sha256": "5c6668376cc5a97eb4b353b4980bb1d2c6a9c5ed296a3490c7f3989c52e12beb",
+      "bytes": 229504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/stomach.10d",
+      "sha256": "fe8da0bb7b1a580178ce4fe436624d5903c5c4a6d1ad46c0b9997fd5970c9849",
+      "bytes": 442496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/thoracic-bones.10d",
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+      "bytes": 2663680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/thoracic-muscular-context.10d",
+      "sha256": "4aad50738792f9ee19ab503059ea46a168160d7873f67040043f09ee1f8772e7",
+      "bytes": 394624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituents/venous-tree.10d",
+      "sha256": "979f5d96d1fdd3936c4c4dfca47fb9d4bdaffe9cb8c505624c6e1d8a7f045c18",
+      "bytes": 930560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/evidence/native-source-inventory.json",
+      "sha256": "0916b6186f38bf9f20d05c5767f69f3404f2c18d5e82af19fff045681f3e903a",
+      "bytes": 43273
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/evidence/registration-containment-final.json",
+      "sha256": "b18903349899878900f773457de6c48fe116cd445bba749fc900fe4e9d57aeaa",
+      "bytes": 9235
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/evidence/transition-landmarks.json",
+      "sha256": "fa214411ad452551e6a2394d4eba9fc5463a266947912679ec2a118419aaa3c6",
+      "bytes": 17707
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/evidence/native-scene-readback.json",
+      "sha256": "1fe2b7e876c145e0240871d9291da4d7ceb036a645140e92f08573dbdbfd5cdf",
+      "bytes": 19974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/evidence/functional-registration-routes.json",
+      "sha256": "c3471444bc31c2fee59731408c66a4ba71beb95b6426324f650b4f05caaddfff",
+      "bytes": 4072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/evidence/native-contact-screen.json",
+      "sha256": "2a7ec9fffc8bd70a98681e76fc0033e062a214036aa23af49d653ea33a2e0f11",
+      "bytes": 5935
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/instantiated-sections/registered-abdominopelvic-instance-cut.json",
+      "sha256": "0c15ad7aba3af7e3093e79e3250e0216d949d001bc89b54f0e06b629cfb31a93",
+      "bytes": 2656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/instantiated-sections/abdominopelvic-native-input.hmc",
+      "sha256": "877cb28f89352d53bbd86f725359424077021557b5777d6f71d214ca53d450df",
+      "bytes": 5348243
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/instantiated-sections/registered-thoracic-instance-cut.json",
+      "sha256": "57e248a8be1d54b28fe119daf865f1101d2736eb06b8410462a4208ee127d6f7",
+      "bytes": 2468
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/instantiated-sections/thoracic-native-input.hmc",
+      "sha256": "1539ee3117ff1a110f916a9163c3e6c3c06bba637cabf90d1bc7381fdca6fd30",
+      "bytes": 6046721
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/internal-views/craniospinal-thoracic-pelvic-native-oblique.png",
+      "sha256": "3a9ce1f1a8bf687132c75d88a1ce7c1330cf9b6741c2d041b3d71c1c1310ff37",
+      "bytes": 109801
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/internal-views/intrinsic-native-visceral-anterior.png",
+      "sha256": "cd6f7b47422375bd2edebe9727e9500113a6f8b096b2dc03f295ce8f6c8ab17f",
+      "bytes": 105444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/internal-views/view-receipt.json",
+      "sha256": "56a2b61bec0b5ced6058050bf4eedc3539f0394d1f8a1e3de20ac314716e1988",
+      "bytes": 28417
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/brain.vibe",
+      "sha256": "d645f95e0eac27a3fc4c3563e2b653da2ae2707df56034562912f21e5a3dfca5",
+      "bytes": 288708
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/spinal.vibe",
+      "sha256": "d8960b48f414e504c26a65d41445200fd79d6bb95f5d285d1eff73590bdae46c",
+      "bytes": 182388
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/bladder.vibe",
+      "sha256": "cc0d3cf14dffac5f4ac38519ab67fdcf12dd85c92e3acab00eaf4f16108268bf",
+      "bytes": 91474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/male-reproductive.vibe",
+      "sha256": "d60809885e22929d5eb81f8de52dc8f5e60ac92bcb204b723de3aa15a9daa354",
+      "bytes": 723738
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/osseous-cranium.vibe",
+      "sha256": "fc689a6442b65f61550bb618806ec7e726e060e2e45feea87b8018d9a0e5e6fc",
+      "bytes": 16342586
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/forearm-arm.vibe",
+      "sha256": "85daff96f1fe944bee03597cabd4539a25647c5811d2be8db7d35fae46724cc3",
+      "bytes": 1143266
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/hip-knee-shanks.vibe",
+      "sha256": "b89092e9a33c2bc89a34ae5f9712389a29f994599b9937306db349f9fbccbf10",
+      "bytes": 502921
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/hand-bones.vibe",
+      "sha256": "74e05e67110e076fca40e32f3aa82e67c097c502453f64f9c6cc66422c947e8c",
+      "bytes": 558485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/constituent-authoring/foot-bones.vibe",
+      "sha256": "e0cddd3f4ab008def8fc420d4077afe214c77d3de6e03f7965628f0c8a4d2054",
+      "bytes": 513473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/registered-native-occupancy.json",
+      "sha256": "8d8de22c3d4da66b19280b1be1719c3cbb2b7fb45aafed6bd4a6d89a35cb90a0",
+      "bytes": 11275
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/registered-native-scene.json",
+      "sha256": "5870c189465321b39a8b427154c7e75f71e7c7500261bdcf469bc92290997fc0",
+      "bytes": 62181
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/topology-and-openings.json",
+      "sha256": "ddee0ee3821ab085b80ca33fc33039031a47d2f08649c611f4dcf1ae6db19a3a",
+      "bytes": 4131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/element.n3",
+      "sha256": "34ffd78d46145374c64d0d2a70766c55c570d616f2520792d6e17fcb2cab8191",
+      "bytes": 59836
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/element.shacl.ttl",
+      "sha256": "15ab25c7c7a7bb11b53aa525d980d1adcc796605043fb93c0a4556798bee03db",
+      "bytes": 945
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/element.shex",
+      "sha256": "6e4fe7f269fbbd86ae514d5b7c33077bbb13e9d87999a2fe68be3fb4985761b7",
+      "bytes": 321
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/element.rules.n3",
+      "sha256": "6af9276beb593169f8eaeec0f21341b9cc3523d7cdf99314b589a7a497737661",
+      "bytes": 621
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/manifest.q42.yaml",
+      "sha256": "6067cf5d90a64e24660930e67f766775773d05207c9e20ad22d75bd6eb226484",
+      "bytes": 895
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/element.q42",
+      "sha256": "accb856646b1dc208ba71b595efec1dc981db1afffca0fd919d79ee769ab2053",
+      "bytes": 19008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/release-integrated-final/export/adult-male-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.q42",
+      "sha256": "b9a5d7ec6fa5ca0db4c917c786059156fac56cd03205fe18b039543e8ca892e4",
+      "bytes": 19008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/author.py",
+      "sha256": "e7f5e0231c47b452cc7c60d69582c04c025b893e8d3b9aca6377fa7d2430657d",
+      "bytes": 2321
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/male_mantle.py",
+      "sha256": "94d3508987269773bf046c04226d7c418adaf8163a61a7b82f3cda00dc866a98",
+      "bytes": 2766
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/compartments.py",
+      "sha256": "d79b9f57e162fe36615b630c9b914321e8472aeb938b8bba544185da32a5f0b9",
+      "bytes": 4701
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/measures.py",
+      "sha256": "2cad37f86e38597c8f49f8cabd401c8ae95eb7837bccc81dcf35e81eed2cc31a",
+      "bytes": 5714
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/derives.py",
+      "sha256": "e3eefc061fbf522ba0bb57ba6a6349c0485cabaaccb0701e4a6a8ee89f3aa9bf",
+      "bytes": 5498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/registration.py",
+      "sha256": "dd96dcf39737390a7059c8cc7149c86f1bbbfc5f001884c3d94699bd23917808",
+      "bytes": 7897
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/cranium_registration.py",
+      "sha256": "8e40af9d0f7ff42fd3c1ac2c6c392ca5571cdcb3d7798e52f88ad761fcbe4f58",
+      "bytes": 2499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/extremities.py",
+      "sha256": "908b42163b2b46cc37d6f8b4f5407647e1ae7bec9070dfa9f86a40e745ab80ff",
+      "bytes": 1767
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/lower_articulations.py",
+      "sha256": "94cf1b6996b8dae7b92ed619720a46fdf66694fa755d30bc52893e2cf6042b71",
+      "bytes": 3136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/appendicular.py",
+      "sha256": "703b48fdbe4d9104897831acb516c73b11ecd12bf95f598a13121d570f96b191",
+      "bytes": 1622
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/package.py",
+      "sha256": "51e83f710ca2ebabc94b7665be227412fbc4b43374faf0ce6ea98c8d4f9222c6",
+      "bytes": 17275
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/cap_geometry.py",
+      "sha256": "dca10034c69d9c197f27b7d3895f45cf92c7987ea5d44e11ca5df2556ed938f3",
+      "bytes": 8856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/assembly_readback.py",
+      "sha256": "c80db74a46875977905dbcae56b4a20df48bdff463a5bb482e22929027a4e33f",
+      "bytes": 3060
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/contact_audit.py",
+      "sha256": "36261d53e2506d3737a4501e2c90dcf8e979b53f44f97235e2dcbe5c6889c191",
+      "bytes": 1834
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/route_contacts.py",
+      "sha256": "1878b7766e1c6193251a9ab1c81a0b304caa58fbd31601447ca0f81346e45e53",
+      "bytes": 3016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/internal_render.py",
+      "sha256": "b5e1fd3cb1c8f34d1c87c015c200cf56ea84ef96f63529bc323a4d7683015aed",
+      "bytes": 4599
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/geometry_review.py",
+      "sha256": "e5cbf9f2896e7e9203f2ce064c01ee20cef4c9ec5103153b631f4b6d1b0aa3ff",
+      "bytes": 4476
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/transition_proof.py",
+      "sha256": "1fc822f8f728d58ae2eba3f7dc955ad46badbbf39b64945ea775d6a753cbc829",
+      "bytes": 3733
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-male-integrated-body-r2/supervisor/independent-native-field-scope.json",
+      "sha256": "12f365c1762a908f1d36c7e8329a7cdc1788306cc6ce74608212f4fe21dbffa5",
+      "bytes": 15077
+    }
+  ]
+}

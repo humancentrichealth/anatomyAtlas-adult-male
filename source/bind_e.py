@@ -1,0 +1,12 @@
+from pathlib import Path
+p=Path("registration.py")
+s=p.read_text().replace('("native-d","brain","brain.10d"','("native-e","brain","brain.10d"')
+s=s.replace('("native-b","male-pelvic"','("native-e","male-pelvic"').replace('("native-c","appendicular"','("native-e","appendicular"').replace('("native-c","hip-knee"','("native-e","hip-knee"').replace('("native-b","hands"','("native-e","hands"').replace('("native-b","feet"','("native-e","feet"')
+s=s.replace('ROOT/"native-d"/"assembly"','ROOT/"native-e"/"assembly"')
+p.write_text(s)
+p=Path("internal_render.py")
+s=p.read_text().replace('ALL=a.ROOT/"native-d"/"assembly"','ALL=a.ROOT/"native-e"/"assembly"')
+p.write_text(s)
+p=Path("transition_proof.py")
+s=p.read_text().replace('(sign*.106,.089,.032),.065,.089','(sign*.106,.083,.032),.065,.083').replace('(sign*.345,.883,.015),.06,.883','(sign*.345,.883,.021),.06,.883')
+p.write_text(s)
