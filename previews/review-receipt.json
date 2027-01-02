@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1096256,
-    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-adult-male\\dist\\adult-male-hero-v2-emf.10d",
+    "path": "dist/adult-male-hero-v2-emf.10d",
     "sha256": "d01aa03b91473b51739324490a5b209c1fd113fd88f7952abbb350591b5854aa"
   },
   "textures": {
     "asset_key": "inputs/adult-male-hero-v2-emf.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-adult-male\\dist\\adult-male-hero-v2.hmc",
+    "hmc_path": "dist/adult-male-hero-v2.hmc",
     "hmc_sha256": "dd778bc7f95f1ac04a1b68743169cb308a359deb753ca0eaef451e7dd7d6fee8",
     "requested": 0,
     "resident": 0

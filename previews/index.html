@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · \\?\C:\github\HumanCentricHealth\anatomyAtlas-adult-male\dist\adult-male-hero-v2-emf.10d</title><style>
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · dist/adult-male-hero-v2-emf.10d</title><style>
 :root {
   --background: #0a1014;
   --surface: #0f171d;
@@ -370,7 +370,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   <main class="max-w-5xl mx-auto space-y-4">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 shadow-sm space-y-3">
       <div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">synth.native-10d-preview/v1 · Volumetric Turntable</div>
-      <h1 class="text-lg font-semibold font-mono truncate">\\?\C:\github\HumanCentricHealth\anatomyAtlas-adult-male\dist\adult-male-hero-v2-emf.10d</h1>
+      <h1 class="text-lg font-semibold font-mono truncate">dist/adult-male-hero-v2-emf.10d</h1>
       <div class="text-xs font-mono text-[var(--muted-foreground)]">SHA-256: d01aa03b91473b51739324490a5b209c1fd113fd88f7952abbb350591b5854aa (1096256 B)</div>
       <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-[var(--border)]">
         <button id="motion-play-btn" onclick="toggleMotionPlay()" class="px-3 py-1 rounded-md text-xs font-mono font-semibold border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Play Motion</button>
@@ -459,13 +459,13 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   &quot;scope&quot;: &quot;native readback PNG projection; not model acceptance or an adapter capability receipt&quot;,
   &quot;source&quot;: {
     &quot;bytes&quot;: 1096256,
-    &quot;path&quot;: &quot;\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-adult-male\\dist\\adult-male-hero-v2-emf.10d&quot;,
+    &quot;path&quot;: &quot;dist/adult-male-hero-v2-emf.10d&quot;,
     &quot;sha256&quot;: &quot;d01aa03b91473b51739324490a5b209c1fd113fd88f7952abbb350591b5854aa&quot;
   },
   &quot;textures&quot;: {
     &quot;asset_key&quot;: &quot;inputs/adult-male-hero-v2-emf.10d&quot;,
     &quot;auto_discovered&quot;: true,
-    &quot;hmc_path&quot;: &quot;\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-adult-male\\dist\\adult-male-hero-v2.hmc&quot;,
+    &quot;hmc_path&quot;: &quot;dist/adult-male-hero-v2.hmc&quot;,
     &quot;hmc_sha256&quot;: &quot;dd778bc7f95f1ac04a1b68743169cb308a359deb753ca0eaef451e7dd7d6fee8&quot;,
     &quot;requested&quot;: 0,
     &quot;resident&quot;: 0
@@ -553,7 +553,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
     function submitViewportAnnotation() {
       var comment = (document.getElementById('ann-comment') || {}).value || '';
       var status = document.getElementById('ann-status');
-      var payload = { file: '\\?\C:\github\HumanCentricHealth\anatomyAtlas-adult-male\dist\adult-male-hero-v2-emf.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
+      var payload = { file: 'dist/adult-male-hero-v2-emf.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
       fetch('http://127.0.0.1:8787/api/project/annotations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
