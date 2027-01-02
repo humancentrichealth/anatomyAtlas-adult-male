@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.5274171233177185,
+      0.9622694849967957,
+      0.16216003894805908
+    ],
+    "bounds_min": [
+      -0.562771737575531,
+      -0.9989625811576843,
+      -0.19636282324790955
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.2064568996429443,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.01767730712890625,
+      -0.018346548080444336,
+      -0.017101392149925232
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 45,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT5",
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.2064568996429443,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 119992,
+    "vertex_count": 60003,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1096256,
+    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-adult-male\\dist\\adult-male-hero-v2-emf.10d",
+    "sha256": "d01aa03b91473b51739324490a5b209c1fd113fd88f7952abbb350591b5854aa"
+  },
+  "textures": {
+    "asset_key": "inputs/adult-male-hero-v2-emf.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-adult-male\\dist\\adult-male-hero-v2.hmc",
+    "hmc_sha256": "dd778bc7f95f1ac04a1b68743169cb308a359deb753ca0eaef451e7dd7d6fee8",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 711212,
+      "camera_distance_applied": 3.2064568996429443,
+      "camera_distance_requested": 3.2064568996429443,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.01767730712890625,
+        -0.018346548080444336,
+        -0.017101392149925232
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 768,
+      "sha256": "360fd35b2bd49e5c7c9800c3b8d925f5901a603818424b96e4ec33d4fd64093d",
+      "width": 768
+    },
+    {
+      "bytes": 690711,
+      "camera_distance_applied": 3.2064568996429443,
+      "camera_distance_requested": 3.2064568996429443,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.01767730712890625,
+        -0.018346548080444336,
+        -0.017101392149925232
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 768,
+      "sha256": "58221ad419e03d862ee86c61f8c0a609c5b6debff3f94b038563228f1535d469",
+      "width": 768
+    },
+    {
+      "bytes": 712662,
+      "camera_distance_applied": 3.2064568996429443,
+      "camera_distance_requested": 3.2064568996429443,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.01767730712890625,
+        -0.018346548080444336,
+        -0.017101392149925232
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 768,
+      "sha256": "961594b92bc7ca879635f733b78bb42c870a3386cb3340ca04e6eb6a641933e6",
+      "width": 768
+    }
+  ]
+}
